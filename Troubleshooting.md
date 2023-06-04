@@ -1,15 +1,15 @@
-### The installer says to select a kind of GPU. Which do I select?
+# The installer says to select a kind of GPU. Which do I select?
 You need to research what GPU is in your computer. If you have an Nvidia GPU, select `A`. If you have an Apple M Series laptop, select `C`. If you have any other kind of GPU (AMD and Intel GPUs are not supported) or no GPU at all, select `D`.
 
-### The installer is asking me to download a model. What do I do?
+# The installer is asking me to download a model. What do I do?
 ChatLLaMA was built to run LLMs that you can chat with (think ChatGPT). This is the point where you have to download the LLM that you want to chat with. There are a number of models to choose from like LLaMA, Vicuna, Wizard, MPT, etc. Usually these models are found on the website called [Hugging Face](https://huggingface.co/). If you are new to this, I recommend starting with one of the smallest models you can find like [TheBloke/LLaMa-7B-GGML](https://huggingface.co/TheBloke/LLaMa-7B-GGML).
 
 To use this model, select `L` and then type `TheBloke/LLaMa-7B-GGML`. This will download the model from Hugging Face's website. It will take some time to finish. Make sure you have enough space on your hard drive. These models are very big.
 
-### The installer is asking for a Discord bot token. What is a Discord bot token?
+# The installer is asking for a Discord bot token. What is a Discord bot token?
 In order to create a Discord bot, you have to create a [Discord bot application](https://discord.com/developers/applications) and invite it to the Discord server where you want it to be. After you create the application, you can obtain the token for it under Bot -> Token -> Reset Token.
 
-### The installation failed
+# The installation failed
 Here are some reasons why the installation could fail:
 - Not enough space on your computer for the install (it takes dozens of gigabytes, not even including the model)
   - If this is the case, you need to free up enough space
@@ -24,7 +24,7 @@ Here are some reasons why the installation could fail:
 
 If you can't fix the problem and it doesn't happen when you run [text-generation-webui](https://github.com/oobabooga/text-generation-webui), open up an issue. Make sure to include your entire install log, operating system, model, and GPU.
 
-### My model is not running
+# My model is not running
 There are some basics that should be known for running a model:
 - Some models only work on Nvidia GPUs
   - If you see a model labeled GPTQ, it only works on Nvidia GPUs
@@ -44,10 +44,10 @@ Another common issue is when trying to run a model on the CPU, the `--cpu` flag 
 
 To add flags to ChatLLaMA, open the downloaded script with a text editor and edit the `CHATLLAMA_FLAGS` line with your flags. For example, if I wanted to add the `--cpu` flag to the Windows script, it would look like `set CHATLLAMA_FLAGS=--cpu`.
 
-### I need to change my Discord bot's token. How do I do that?
+# I need to change my Discord bot's token. How do I do that?
 Open `token.cfg` with a text editor and simply replace the token you have in there with your new token.
 
-### How do I add another model?
+# How do I add another model?
 The easiest way is to run the `cmd_windows/linux/macos.bat/sh` file under the `ChatLLaMA/oobabooga` folder and execute the commands `cd text-generation-webui` and `python download-model.py` to get back to the Hugging Face download menu that was seen on installation.
 
 Models can also be added manually by downloading the model from wherever and moving the model's folder to `ChatLLaMA/oobabooga/text-generation-webui/models`.

@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ### The installer says to select a kind of GPU. Which do I select?
 You need to research what GPU is in your computer. If you have an Nvidia GPU, select `A`. If you have an Apple M Series laptop, select `C`. If you have any other kind of GPU (AMD and Intel GPUs are not supported) or no GPU at all, select `D`.
 

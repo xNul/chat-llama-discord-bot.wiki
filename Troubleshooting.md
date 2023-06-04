@@ -51,3 +51,12 @@ Open `token.cfg` with a text editor and simply replace the token you have in the
 The easiest way is to run the `cmd_windows/linux/macos.bat/sh` file under the `ChatLLaMA/oobabooga` folder and execute the commands `cd text-generation-webui` and `python download-model.py` to get back to the Hugging Face download menu that was seen on installation.
 
 Models can also be added manually by downloading the model from wherever and moving the model's folder to `ChatLLaMA/oobabooga/text-generation-webui/models`.
+
+# How do I update ChatLLaMA?
+The easiest way is to download the latest ChatLLaMA install script, install ChatLLaMA again, and move any files that you want to keep from your previous install like your models in `ChatLLaMA/oobabooga/text-generation-webui/models`.
+
+If you really don't want to do this, there is an alternative, manual method.
+
+ChatLLaMA depends on [text-generation-webui](https://github.com/oobabooga/text-generation-webui) to function, but it is changing constantly. This presents a problem because in order for ChatLLaMA to be working, both ChatLLaMA and text-generation-webui have to be in sync. The installer solves this issue by installing text-generation-webui pinned at the latest commit which ChatLLaMA supports. So to update ChatLLaMA manually, you have to copy over the latest `bot.py` and update text-generation-webui to the latest commit that ChatLLaMA supports.
+
+Updating `bot.py` is pretty simple. Just replace the `bot.py` already in `ChatLLaMA/oobabooga/text-generation-webui` with the latest one. To update text-generation-webui, run the update script located in `ChatLLaMA/oobabooga`, get the latest supported commit from the source code of the installation script, open a terminal in the `ChatLLaMA/oobabooga/text-generation-webui` directory, and run the command `git checkout <commit here>`.
